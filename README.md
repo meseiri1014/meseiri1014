@@ -1,8 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=190&section=header&text=Mohamed%20Elmeseiri&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20%26%20Flutter%20Developer%20%7C%20Founder%20of%20MESEIRI&descAlignY=62&descSize=18" width="100%" alt="Mohamed Elmeseiri Banner" />
+# Mohamed Elmeseiri (محمد المسيري)
+### Full-Stack & Flutter Developer · Founder of [MESEIRI](https://meseiri.com)
 
-<br/>
+**Building Production Web Platforms, ERP Systems & Cross-Platform Mobile Apps**
 
 [![Website](https://img.shields.io/badge/Website-meseiri.com-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://meseiri.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohamed%20Elmeseiri-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-elmeseiri-9a7448321/)
@@ -59,15 +60,6 @@ Full-Stack & Cross-Platform Software Developer with **4 years of hands-on experi
 | **MALDO — Retail POS** | Retail (Shoes & Bags) | Cross-platform Flutter mobile & desktop POS, barcode/stock tracking, daily sales & shift reports | Delivered System |
 | **Meseiri Pharmacy OS** | Healthcare & Retail | Inventory expiry alerts, POS billing, supplier tracking & role-based permissions | Product Suite |
 | **KiddoNest / Meseiri Gym OS** | Nurseries & Fitness | Attendance, subscriptions, parent/member portals & financial dashboards | In Active Development |
-
----
-
-### GitHub Overview
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=meseiri1014&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" alt="Mohamed Elmeseiri GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meseiri1014&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" />
-</div>
 
 ---
 
