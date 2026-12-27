@@ -59,7 +59,8 @@ Full-Stack & Cross-Platform Software Developer with **4 years of hands-on experi
 | **CARLITO — Factory ERP** | Garment Manufacturing | Production orders, raw materials inventory, costing, sales, clients, treasury & financial reports | Delivered System |
 | **MALDO — Retail POS** | Retail (Shoes & Bags) | Cross-platform Flutter mobile & desktop POS, barcode/stock tracking, daily sales & shift reports | Delivered System |
 | **Meseiri Pharmacy OS** | Healthcare & Retail | Inventory expiry alerts, POS billing, supplier tracking & role-based permissions | Product Suite |
-| **KiddoNest / Meseiri Gym OS** | Nurseries & Fitness | Attendance, subscriptions, parent/member portals & financial dashboards | In Active Development |
+| **[Baraem / KiddoNest — Nursery OS](https://baraem-nursery-os.vercel.app)** | Nurseries & Early Education | React, TypeScript, Vite — attendance, child profiles, parent portal, fees & daily reports | [Live Demo](https://baraem-nursery-os.vercel.app) |
+| **[Meseiri Gym OS](https://meseiri-gym-os-tan.vercel.app)** | Gyms & Fitness Centers | React, TypeScript, Vite — member subscriptions, check-in, freeze/renewals, coaches & cashflow | [Live Demo](https://meseiri-gym-os-tan.vercel.app) |
 
 ---
 
