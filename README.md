@@ -58,9 +58,11 @@ Full-Stack & Cross-Platform Software Developer with **4 years of hands-on experi
 | **[Dr. Abdelrahman Physio Platform](https://dr-abdelrahman-physio.vercel.app)** | Healthcare & Clinics | React, Supabase Auth & strict RLS patient data isolation, PDF medical reports, exercise tracking, bookings | [Live Demo](https://dr-abdelrahman-physio.vercel.app) |
 | **CARLITO — Factory ERP** | Garment Manufacturing | Production orders, raw materials inventory, costing, sales, clients, treasury & financial reports | Delivered System |
 | **MALDO — Retail POS** | Retail (Shoes & Bags) | Cross-platform Flutter mobile & desktop POS, barcode/stock tracking, daily sales & shift reports | Delivered System |
-| **Meseiri Pharmacy OS** | Healthcare & Retail | Inventory expiry alerts, POS billing, supplier tracking & role-based permissions | Product Suite |
-| **[Baraem / KiddoNest — Nursery OS](https://baraem-nursery-os.vercel.app)** | Nurseries & Early Education | React, TypeScript, Vite — attendance, child profiles, parent portal, fees & daily reports | [Live Demo](https://baraem-nursery-os.vercel.app) |
-| **[Meseiri Gym OS](https://meseiri-gym-os-tan.vercel.app)** | Gyms & Fitness Centers | React, TypeScript, Vite — member subscriptions, check-in, freeze/renewals, coaches & cashflow | [Live Demo](https://meseiri-gym-os-tan.vercel.app) |
+| **Meseiri Pharmacy OS** | Pharmacies & Healthcare | React, TypeScript, Supabase Auth/RLS — multi-branch 1D/2D barcode POS, FEFO, split payments, insurance claims & Google Drive backup | Production v1.1 |
+| **[Baraem / KiddoNest — Nursery OS](https://baraem-nursery-os.vercel.app)** | Nurseries & Early Education | React, TypeScript, Vite — 2-in-1 management + branded nursery website, isolated teacher/parent portals, tuition & reports | [Live Demo](https://baraem-nursery-os.vercel.app) |
+| **[Meseiri Gym OS](https://meseiri-gym-os-tan.vercel.app)** | Gyms & Fitness Centers | React, TypeScript, Vite — QR check-in, member subscriptions, freeze/renewals, blind shift closing, coaches & InBody tracking | [Live Demo](https://meseiri-gym-os-tan.vercel.app) |
+| **MESEIRI Knit Studio** | Industrial Textile & Knitting CAD | Electron (Windows Desktop), React, TypeScript — AI-assisted flat knitting CAD & stitch/cost calculator for STOLL & Chinese machines | Production v1.0 |
+| **Eng. Mohamed Hatem Soud — BIM Portfolio** | Civil & Structural Engineering | Next.js 16, React 19, Three.js 3D BIM viewer, PDF.js 2D drawings, Leaflet global map, Supabase RLS & PWA | Delivered Client System |
 
 ---
 
